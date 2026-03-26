@@ -154,7 +154,7 @@ const columns = [
     }
   },
   {
-    title: 'ຊົ່ວໂມງຮຽນ',
+    title: 'ໄລຍະເວລາຮຽນ',
     dataIndex: 'duration_hours',
     key: 'duration_hours',
     customRender: ({ record }: { record: ICourseEntity }) => {

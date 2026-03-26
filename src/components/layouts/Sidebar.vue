@@ -1,6 +1,6 @@
 <template>
     <div class="logo">
-        <img src="/public/image.png"/>
+        <img src="/public/image copy.png"/>
     </div>
       <a-menu v-model:selectedKeys="selectedKeys" class="sidebar-menu" mode="inline">
         <a-menu-item key="1" @click="handleMenuClick('customer')">
